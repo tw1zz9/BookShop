@@ -1,0 +1,1 @@
+"""BookShop desktop application."""
